@@ -1,0 +1,19 @@
+Alphabet (Σ): push, stat_ok, stat_fail, dep_ok, dep_fail, net_ok, net_fail, sensor_ok, sensor_fail, fix, deploy
+
+States (Q): q0 Idle, q1 Static scan, q2 Dependency scan, q3 Network scan, q4 Sensor check, q5 Ready to deploy (accepting), q6 Failure/sink
+
+Start: q0
+Accepting: q5
+
+Transitions:
+q0 --push--> q1
+q1 --stat_ok--> q2
+q1 --stat_fail--> q6
+q2 --dep_ok--> q3
+q2 --dep_fail--> q6
+q3 --net_ok--> q4
+q3 --net_fail--> q6
+q4 --sensor_ok--> q5
+q4 --sensor_fail--> q6
+q6 --fix--> q1
+q5 --deploy--> q0

@@ -1,0 +1,8 @@
+# Nmap 7.95 scan initiated Mon Oct 27 10:31:59 2025 as: /usr/lib/nmap/nmap -sS -oN reports/nmap.txt localhost
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.0000080s latency).
+Other addresses for localhost (not scanned): ::1
+All 1000 scanned ports on localhost (127.0.0.1) are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+
+# Nmap done at Mon Oct 27 10:32:00 2025 -- 1 IP address (1 host up) scanned in 0.23 seconds
